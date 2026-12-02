@@ -11,11 +11,11 @@ RECIPE = """Midnight Honey-Soy Butter Toast
 
 One thick slice of white bread, toasted deep gold until the edges crackle.
 
-While it toasts, melt 1 tablespoon salted butter with 1 teaspoon honey and half a teaspoon of soy sauce -- it turns glossy, salty-sweet, almost caramel.
+While it toasts, melt 1 tablespoon salted butter with 1 teaspoon honey and half a teaspoon of soy sauce until it turns glossy and almost caramel -- salty, sweet, and just a little smoky.
 
-Brush it thick over the hot slice so it soaks in and shines. Scatter a pinch of sesame seeds on top for a nutty crunch.
+Brush it thick over the hot slice so it pools in the craters and soaks in, glistening. Scatter a pinch of sesame seeds on top for a nutty crunch.
 
-Sweet, salty, buttery, with a whisper of umami -- the toast that tastes like midnight mischief, made in three minutes."""
+Sweet, salty, buttery, with a whisper of umami -- crisp at the edges, soft in the middle, gone in three minutes."""
 
 OUTPUT_PATH = "/output/entry.txt"
 
